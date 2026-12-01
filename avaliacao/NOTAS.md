@@ -16,12 +16,13 @@ Todas as notas numéricas estão em escala de **0 a 10**.
 | Entrega 8 - Sprint 4               |   10 |           6,1 |       6,7 |  6,6 |        6,9 |      7,7 |
 | Entrega 9 - Release Candidate      |   10 |           7,3 |       8,5 |  7,0 |        8,1 |      8,4 |
 | Entrega 10 - Apresentação Final    |   10 |           8,2 |       8,2 |  8,2 |        8,2 |      8,2 |
+| Entrega 11 - Defesa Técnica        |   30 |           4,8 |       2,0 |  2,0 |        8,0 |      7,0 |
 
-## Nota Parcial
+## Nota Final
 
-| Integrante | Nota parcial |
+| Integrante | Nota final |
 |---|---:|
-| Ana Clara Teixeira Ronzani | **7,5 / 10** |
-| Davi Israel Quirino | **7,0 / 10** |
-| João Vitor Schmitt | **7,1 / 10** |
-| Leonardo Victor Muller De Morais | **7,8 / 10** |
+| Ana Clara Teixeira Ronzani | **6,0 / 10** |
+| Davi Israel Quirino | **5,7 / 10** |
+| João Vitor Schmitt | **7,3 / 10** |
+| Leonardo Victor Muller De Morais | **7,6 / 10** |
